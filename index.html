@@ -1,0 +1,860 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+
+<title>TRADE WITH GUPTA | Trading Learning Community</title>
+
+<meta name="description" content="Join Trade With Gupta for free educational updates, trading concepts, market learning and beginner-friendly educational resources.">
+
+<!-- =========================================
+     EDIT HERE - WEBSITE SETTINGS
+========================================= -->
+
+<script>
+const CONFIG = {
+
+  // META PIXEL ID
+  pixelId: "1194398306323014",
+
+  // TELEGRAM CHANNEL LINK
+  telegramLink: "https://t.me/+kxOK8ISWk1c2ZDNl",
+
+  // YOUR LOGO
+  logoUrl: "https://i.ibb.co/8D8Q6p2f/photo-2026-12-03-17-19-36.jpg",
+
+  // AGENCY TELEGRAM LINK
+  agencyLink: "https://t.me/+KMkMkqIAJvliMzM1",
+
+  // BRAND NAME
+  brandName: "TRADE WITH SHIVANI"
+
+};
+</script>
+
+<!-- =========================================
+     META PIXEL
+========================================= -->
+
+<script>
+if (
+  CONFIG.pixelId &&
+  CONFIG.pixelId !== "PASTE_YOUR_META_PIXEL_ID"
+) {
+
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];
+  t=b.createElement(e);t.async=!0;
+  t.src=v;
+  s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}
+  (window,document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+
+  fbq('init', CONFIG.pixelId);
+  fbq('track', 'PageView');
+}
+</script>
+
+<!-- =========================================
+     FAVICON
+========================================= -->
+
+<link rel="icon" id="favicon" type="image/jpeg">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#07111f;
+  color:#ffffff;
+  min-height:100vh;
+}
+
+/* BACKGROUND */
+
+.page-bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(37,99,235,.22),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 100% 80%,
+      rgba(14,165,233,.08),
+      transparent 45%
+    ),
+    #07111f;
+}
+
+/* HEADER */
+
+header{
+  width:100%;
+  background:rgba(9,20,36,.88);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(12px);
+}
+
+.header-inner{
+  max-width:760px;
+  margin:auto;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.header-logo{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid #38bdf8;
+  box-shadow:0 0 15px rgba(56,189,248,.25);
+}
+
+.brand-name{
+  font-size:15px;
+  font-weight:900;
+  letter-spacing:.5px;
+  color:#ffffff;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+  max-width:760px;
+  margin:auto;
+  padding:36px 18px;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:15px 0 35px;
+}
+
+.main-logo{
+  width:132px;
+  height:132px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid #38bdf8;
+  box-shadow:
+    0 0 0 7px rgba(56,189,248,.08),
+    0 15px 45px rgba(0,0,0,.4);
+  margin-bottom:25px;
+}
+
+.top-label{
+  display:inline-block;
+  padding:7px 15px;
+  border:1px solid rgba(56,189,248,.3);
+  background:rgba(56,189,248,.08);
+  color:#7dd3fc;
+  border-radius:50px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
+  margin-bottom:17px;
+}
+
+h1{
+  font-size:clamp(30px,7vw,46px);
+  line-height:1.15;
+  font-weight:900;
+  letter-spacing:-1px;
+  color:#ffffff;
+}
+
+h1 span{
+  color:#38bdf8;
+}
+
+.subtitle{
+  max-width:530px;
+  margin:15px auto 0;
+  font-size:15px;
+  line-height:1.8;
+  color:#a7b7cc;
+}
+
+/* JOIN BUTTON */
+
+.join-btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:11px;
+  min-width:275px;
+  padding:17px 30px;
+  margin-top:29px;
+  border-radius:50px;
+  background:linear-gradient(
+    135deg,
+    #229ed9,
+    #0878c9
+  );
+  color:#ffffff;
+  text-decoration:none;
+  font-size:16px;
+  font-weight:900;
+  box-shadow:
+    0 10px 30px rgba(14,165,233,.25);
+  transition:.25s ease;
+  cursor:pointer;
+}
+
+.join-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:
+    0 15px 35px rgba(14,165,233,.4);
+}
+
+.join-btn:active{
+  transform:scale(.97);
+}
+
+.telegram-icon{
+  width:23px;
+  height:23px;
+  flex-shrink:0;
+}
+
+.free-text{
+  font-size:12px;
+  color:#94a3b8;
+  margin-top:15px;
+}
+
+.trust-note{
+  max-width:400px;
+  margin:15px auto 0;
+  font-size:10px;
+  color:#718096;
+  line-height:1.7;
+}
+
+/* INFO BOX */
+
+.info-box{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  background:linear-gradient(
+    145deg,
+    rgba(21,40,65,.95),
+    rgba(11,25,44,.95)
+  );
+  border:1px solid rgba(148,163,184,.15);
+  border-radius:18px;
+  padding:24px 10px;
+  box-shadow:0 10px 35px rgba(0,0,0,.15);
+}
+
+.info-item{
+  text-align:center;
+}
+
+.info-item strong{
+  display:block;
+  font-size:21px;
+  font-weight:900;
+  color:#38bdf8;
+}
+
+.info-item span{
+  display:block;
+  margin-top:7px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.7px;
+  text-transform:uppercase;
+  color:#94a3b8;
+}
+
+/* FEATURES */
+
+.features-section{
+  padding-top:38px;
+}
+
+.section-title{
+  text-align:center;
+  font-size:21px;
+  font-weight:900;
+  margin-bottom:20px;
+}
+
+.section-title span{
+  color:#38bdf8;
+}
+
+.features{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+}
+
+.feature{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:18px 14px;
+  background:rgba(18,35,57,.9);
+  border:1px solid rgba(148,163,184,.13);
+  border-radius:14px;
+  transition:.2s;
+}
+
+.feature:hover{
+  border-color:rgba(56,189,248,.4);
+  transform:translateY(-2px);
+}
+
+.check{
+  width:25px;
+  height:25px;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:rgba(16,185,129,.12);
+  color:#34d399;
+  font-weight:900;
+}
+
+.feature h3{
+  font-size:13px;
+  font-weight:800;
+  color:#ffffff;
+  margin-bottom:6px;
+}
+
+.feature p{
+  font-size:11px;
+  line-height:1.7;
+  color:#9aabc0;
+}
+
+/* SECOND BUTTON */
+
+.bottom-cta{
+  text-align:center;
+  padding:35px 0 25px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#091525;
+  border-top:1px solid rgba(255,255,255,.09);
+  padding:30px 18px;
+  text-align:center;
+}
+
+.footer-inner{
+  max-width:680px;
+  margin:auto;
+}
+
+.footer-brand{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  margin-bottom:17px;
+}
+
+.footer-logo{
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  object-fit:cover;
+  border:1px solid #38bdf8;
+}
+
+.footer-brand span{
+  font-size:13px;
+  font-weight:900;
+  color:#ffffff;
+}
+
+.disclaimer{
+  font-size:11px;
+  line-height:1.8;
+  color:#94a3b8;
+}
+
+.agency-note{
+  max-width:620px;
+  margin:15px auto 0;
+  font-size:10px;
+  line-height:1.7;
+  color:#718096;
+}
+
+.agency-link{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  margin-top:18px;
+  padding-top:16px;
+  border-top:1px solid rgba(255,255,255,.1);
+  color:#38bdf8;
+  font-size:12px;
+  font-weight:800;
+  text-decoration:none;
+  transition:.2s;
+}
+
+.agency-link:hover{
+  color:#7dd3fc;
+}
+
+/* MOBILE */
+
+@media(max-width:520px){
+
+  .container{
+    padding:27px 15px;
+  }
+
+  .hero{
+    padding-top:12px;
+  }
+
+  .main-logo{
+    width:115px;
+    height:115px;
+  }
+
+  h1{
+    font-size:32px;
+  }
+
+  .subtitle{
+    font-size:13px;
+  }
+
+  .join-btn{
+    width:100%;
+    min-width:0;
+    padding:16px 15px;
+    font-size:15px;
+  }
+
+  .features{
+    grid-template-columns:1fr;
+  }
+
+  .info-box{
+    padding:19px 5px;
+  }
+
+  .info-item strong{
+    font-size:19px;
+  }
+
+  .info-item span{
+    font-size:9px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page-bg"></div>
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header>
+
+  <div class="header-inner">
+
+    <img
+      id="headerLogo"
+      class="header-logo"
+      alt="Trade With Gupta Logo"
+    >
+
+    <span class="brand-name">
+     TRADE WITH SHIVANI
+    </span>
+
+  </div>
+
+</header>
+
+<!-- =========================================
+     MAIN CONTENT
+========================================= -->
+
+<main class="container">
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <img
+      id="mainLogo"
+      class="main-logo"
+      alt="Trade With Gupta"
+    >
+
+    <div>
+      <span class="top-label">
+        TRADING LEARNING COMMUNITY
+      </span>
+    </div>
+
+    <h1>
+      TRADE WITH <span>SHIVANI</span>
+    </h1>
+
+    <p class="subtitle">
+      Learn and explore trading concepts, market knowledge
+      and educational updates through our learning community.
+    </p>
+
+    <!-- FIRST TELEGRAM BUTTON -->
+
+    <a href="#" class="join-btn telegram-join">
+
+      <svg class="telegram-icon"
+        viewBox="0 0 24 24"
+        fill="currentColor">
+
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373
+        12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562
+        8.248l-1.97 9.289c-.145.658-.537.818-1.084.508
+        l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295
+        l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12
+        l-6.871 4.326-2.962-.924c-.643-.204-.657-.643
+        .136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/>
+
+      </svg>
+
+      JOIN FREE TELEGRAM
+
+    </a>
+
+    <p class="free-text">
+      Free Educational Updates · Learn Together
+    </p>
+
+    <p class="trust-note">
+      By joining, you agree to access the community
+      and its educational content.
+    </p>
+
+  </section>
+
+  <!-- COMMUNITY INFORMATION -->
+
+  <section class="info-box">
+
+    <div class="info-item">
+      <strong>Learn</strong>
+      <span>Education</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Daily</strong>
+      <span>Updates</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Free</strong>
+      <span>Community</span>
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="features-section">
+
+    <h2 class="section-title">
+      WHAT YOU GET <span>INSIDE</span>
+    </h2>
+
+    <div class="features">
+
+      <div class="feature">
+
+        <span class="check">✓</span>
+
+        <div>
+          <h3>Beginner Friendly</h3>
+          <p>
+            Explore trading basics and educational concepts
+            at your own pace.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="feature">
+
+        <span class="check">✓</span>
+
+        <div>
+          <h3>Market Education</h3>
+          <p>
+            Learn about market concepts and
+            trading fundamentals.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="feature">
+
+        <span class="check">✓</span>
+
+        <div>
+          <h3>Educational Updates</h3>
+          <p>
+            Stay informed with learning resources
+            and community updates.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="feature">
+
+        <span class="check">✓</span>
+
+        <div>
+          <h3>Learning Community</h3>
+          <p>
+            Explore discussions and learn
+            with other community members.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SECOND TELEGRAM BUTTON -->
+
+  <section class="bottom-cta">
+
+    <a href="#" class="join-btn telegram-join">
+
+      <svg class="telegram-icon"
+        viewBox="0 0 24 24"
+        fill="currentColor">
+
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373
+        12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562
+        8.248l-1.97 9.289c-.145.658-.537.818-1.084.508
+        l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295
+        l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12
+        l-6.871 4.326-2.962-.924c-.643-.204-.657-.643
+        .136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/>
+
+      </svg>
+
+      JOIN FREE TELEGRAM
+
+    </a>
+
+  </section>
+
+</main>
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+
+      <img
+        id="footerLogo"
+        class="footer-logo"
+        alt="Trade With Gupta Logo"
+      >
+
+      <span>TRADE WITH SHIVANI</span>
+
+    </div>
+
+    <p class="disclaimer">
+
+      For educational purposes only. Trading and investing
+      in financial markets involves risk, including possible
+      loss of capital. Past performance is not indicative
+      of future results. This is not financial advice.
+
+    </p>
+
+    <p class="agency-note">
+
+      AdNex Pro Agency is an independent advertising
+      technology provider and is not affiliated with or
+      responsible for this channel, its operator or its content.
+      This website is not affiliated with Meta Platforms
+      or Telegram.
+
+    </p>
+
+    <a
+      href="#"
+      id="agencyLink"
+      class="agency-link"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+
+      Ads Managed by AdNexProAgency
+
+    </a>
+
+  </div>
+
+</footer>
+
+<!-- =========================================
+     AUTOMATIC SETTINGS
+========================================= -->
+
+<script>
+
+// LOGO SETTINGS
+
+document.getElementById("headerLogo").src = CONFIG.logoUrl;
+document.getElementById("mainLogo").src = CONFIG.logoUrl;
+document.getElementById("footerLogo").src = CONFIG.logoUrl;
+
+// FAVICON
+
+document.getElementById("favicon").href = CONFIG.logoUrl;
+
+// AGENCY LINK
+
+document.getElementById("agencyLink").href = CONFIG.agencyLink;
+
+// TELEGRAM BUTTON LINKS
+
+document.querySelectorAll(".telegram-join").forEach(function(button){
+
+  button.href = CONFIG.telegramLink;
+
+});
+
+// =========================================
+// META SUBSCRIBE EVENT
+// ONLY ONE EVENT PER PAGE OPEN
+// =========================================
+
+let subscribeFired = false;
+
+document.querySelectorAll(".telegram-join").forEach(function(button){
+
+  button.addEventListener("click",function(event){
+
+    event.preventDefault();
+
+    if(subscribeFired){
+      return;
+    }
+
+    // Prevent duplicate event
+    subscribeFired = true;
+
+    // Check valid Telegram link
+    if(
+      !CONFIG.telegramLink ||
+      CONFIG.telegramLink === "PASTE_YOUR_TELEGRAM_CHANNEL_LINK"
+    ){
+      alert("Please add your Telegram Channel Link in CONFIG.");
+      subscribeFired = false;
+      return;
+    }
+
+    let redirected = false;
+
+    function openTelegram(){
+
+      if(redirected) return;
+
+      redirected = true;
+
+      window.location.href = CONFIG.telegramLink;
+
+    }
+
+    // FIRE META SUBSCRIBE EVENT
+
+    if(
+      typeof fbq === "function" &&
+      CONFIG.pixelId !== "PASTE_YOUR_META_PIXEL_ID"
+    ){
+
+      fbq(
+        "track",
+        "Subscribe",
+        {},
+        {
+          eventID: "subscribe-" + Date.now(),
+          eventCallback: openTelegram
+        }
+      );
+
+      // Fallback redirect
+      setTimeout(openTelegram, 800);
+
+    }else{
+
+      openTelegram();
+
+    }
+
+  });
+
+});
+
+</script>
+
+</body>
+</html>
